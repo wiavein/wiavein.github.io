@@ -6,7 +6,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>WIAWIN – Creating Opportunities, Connecting Business</title>
-<meta name="description" content="WIAWIN – Creating Opportunities, Connecting Business. Android app developer. Mind Memory app, contact and privacy policy.">
+<meta name="description" content="WIAWIN – Creating Opportunities, Connecting Business. Android app developer. Mind Memory app and privacy policy.">
 <link rel="icon" type="image/webp" href="logo.webp">
 <style>
   /* Latar sama dengan latar logo (#F6EDD6) */
@@ -16,35 +16,30 @@
   main { max-width:42rem; margin:0 auto; padding:1rem 1.25rem 4rem; }
   .topbar { display:flex; justify-content:space-between; align-items:center; gap:1rem; }
   .logo { display:block; width:72px; height:72px; object-fit:contain; }
-  .lang { display:inline-flex; border:1px solid var(--line); border-radius:999px; overflow:hidden; }
-  .lang button { background:transparent; color:var(--muted); border:0; padding:.35rem .9rem; font:inherit; font-size:.9rem; cursor:pointer; }
-  .lang button[aria-pressed="true"] { background:var(--accent); color:var(--bg); }
-  .lang button:focus-visible, a:focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
+  a:focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
   header { padding:1.5rem 0 .5rem; }
   h1 { font-size:2.4rem; letter-spacing:.06em; margin:0 0 .2rem; color:var(--gold); line-height:1.2; }
   .motto { color:var(--muted); font-size:1.1rem; font-style:italic; margin:0; }
   h2 { font-size:1.2rem; margin:2.2rem 0 .6rem; color:var(--accent); }
   p { max-width:65ch; margin:.4rem 0; }
-  dl { margin:0; background:var(--surface); border:1px solid var(--line); border-radius:8px; padding:.5rem 1.1rem; }
-  .row { display:grid; grid-template-columns:6rem 1fr; gap:.75rem; padding:.7rem 0; border-bottom:1px solid var(--line); }
-  .row:last-child { border-bottom:0; }
-  dt { color:var(--muted); }
-  dd { margin:0; overflow-wrap:anywhere; }
   a { color:var(--accent); }
   .app { background:var(--surface); border:1px solid var(--line); border-radius:8px; padding:1rem 1.1rem; }
-  .app h3 { margin:0 0 .3rem; font-size:1.1rem; }
+  .app-head { display:flex; align-items:center; gap:.8rem; margin-bottom:.4rem; }
+  /* Sama dengan tampilan logo di aplikasi: persegi, dipotong dari tengah */
+  .app-head img { width:56px; height:56px; object-fit:cover; border-radius:14px; flex:none; }
+  .app h3 { margin:0; font-size:1.25rem; }
+  .app h4 { margin:1rem 0 .25rem; font-size:1rem; color:var(--accent); }
+  .app ol, .app ul { margin:.25rem 0; padding-left:1.4rem; }
+  .app ul { list-style:none; }
+  .app ul li { position:relative; }
+  .app ul li::before { content:"✅"; position:absolute; left:-1.4rem; font-size:.85em; }
   footer { margin-top:3rem; padding-top:1rem; border-top:1px solid var(--line); color:var(--muted); font-size:.9rem; text-align:center; }
-  html[lang="en"] [data-l="id"], html[lang="id"] [data-l="en"] { display:none; }
 </style>
 </head>
 <body>
 <main>
   <div class="topbar">
     <img class="logo" src="logo.webp" alt="WIAWIN logo" width="72" height="72">
-    <div class="lang" role="group" aria-label="Language / Bahasa">
-      <button type="button" data-set="en" aria-pressed="true">English</button>
-      <button type="button" data-set="id" aria-pressed="false">Indonesia</button>
-    </div>
   </div>
 
   <header>
@@ -52,43 +47,82 @@
     <p class="motto">Creating Opportunities, Connecting Business</p>
   </header>
 
-  <h2><span data-l="en">Application</span><span data-l="id">Aplikasi</span></h2>
+  <h2>Application</h2>
   <div class="app">
-    <h3>Mind Memory</h3>
-    <p data-l="en">An app to improve human memory, based on memory research dating back to the 1800s. With this app, we can train our memory like a genius. It is for students, university students, employees, entrepreneurs, and parents. Become smarter with Mind Memory.</p>
-    <p data-l="id">Aplikasi untuk meningkatkan ingatan manusia sesuai riset sejak tahun 1800-an. Dengan aplikasi ini kita dapat meningkatkan ingatan seperti orang jenius. Aplikasi ini cocok untuk pelajar, mahasiswa, karyawan, pengusaha, dan orang tua. Jadilah pintar bersama Mind Memory.</p>
-    <p><a class="plink" href="mindmemory.html"><span data-l="en">Read the Mind Memory Privacy Policy</span><span data-l="id">Baca Kebijakan Privasi Mind Memory</span></a></p>
+    <div class="app-head">
+      <img src="logomm.webp" alt="Mind Memory app logo" width="56" height="56">
+      <h3>Mind Memory</h3>
+    </div>
+
+    <h4>What is Mind Memory?</h4>
+    <p>Mind Memory is an app for learning vocabulary by writing directly with your finger on the phone screen. It reminds you when to review, so what you learn is not easily forgotten.</p>
+    <h4>It is very easy to use:</h4>
+    <ol>
+      <li>Write the word with your finger on the screen, for example <span lang="zh">你好</span></li>
+      <li>Write the meaning of the word. If you like, you can also add a photo or a voice recording</li>
+      <li>Save everything</li>
+      <li>The app will tell you when it is time to review</li>
+      <li>Test your own memory</li>
+    </ol>
+    <h4>Great for anyone:</h4>
+    <p>Students, university students, or anyone who wants to learn a language on their own.</p>
+    <h4>Best for writing and memorizing:</h4>
+    <ul>
+      <li>Chinese characters (Hanzi)</li>
+      <li>Japanese characters (Kanji, Hiragana, Katakana)</li>
+      <li>Korean characters (Hangul)</li>
+      <li>Thai, Arabic, and other writing systems</li>
+    </ul>
+    <h4>Why Mind Memory:</h4>
+    <ul>
+      <li>Writing with your finger makes vocabulary easier to remember; it sticks far better than just reading</li>
+      <li>Hard words come up often for review, while words you already know appear less often, so your study time is used efficiently</li>
+      <li>Trains your brain to recall on its own, which works better than rereading again and again</li>
+      <li>All your notes are safely stored on your phone</li>
+    </ul>
+
+    <p><a href="mindmemory.html#en">Read the Mind Memory Privacy Policy</a></p>
   </div>
 
-  <h2><span data-l="en">Contact</span><span data-l="id">Kontak</span></h2>
-  <dl>
-    <div class="row"><dt data-l="en">Name</dt><dt data-l="id">Nama</dt><dd>WIAWIN</dd></div>
-    <div class="row"><dt>Email</dt><dd><a href="mailto:herryx@gmail.com">herryx@gmail.com</a></dd></div>
-    <div class="row"><dt>Website</dt><dd><a href="https://www.wiawin.my.id">https://www.wiawin.my.id</a></dd></div>
-  </dl>
+  <div class="app" style="margin-top:1rem">
+    <div class="app-head">
+      <img src="logodigitink.jpeg" alt="Digitink app logo" width="56" height="56">
+      <h3>Digitink</h3>
+    </div>
 
-  <footer>© 2026 WIAWIN · www.wiawin.my.id<br><span data-l="en">All rights reserved.</span><span data-l="id">Semua hak dilindungi.</span></footer>
+    <h4>App (Bookshelf)</h4>
+    <ul>
+      <li>A bookshelf for multiple books; only one title is available right now: Sam Kok <em>(Romance of the Three Kingdoms)</em>.</li>
+      <li>Two languages, Indonesian and English. Set the language in Settings: Auto, Indonesian, or English.</li>
+      <li>Each book keeps its own saved data; display settings apply to all books.</li>
+      <li>Back up your progress with copy and paste; handy when switching phones.</li>
+    </ul>
+    <h4>Features</h4>
+    <ul>
+      <li>Two reading modes: Page Mode (swipe left–right like a book) and Scroll Mode.</li>
+      <li>Fullscreen: tap the center of the screen to bring up the menu.</li>
+      <li>Font size and spacing are adjustable; the default is small so more text fits on each screen.</li>
+      <li>Light and dark themes, plus a dedicated dark reading mode.</li>
+      <li>Listen to the story (TTS): the voice matches the chapter's language, and pages turn automatically.</li>
+      <li>Bookmarks, notes, and reading history.</li>
+    </ul>
+    <h4>Interactive (Sam Kok - Romance of the Three Kingdoms)</h4>
+    <ul>
+      <li>Story choices affect Loyalty, Reputation, and Strategy.</li>
+      <li>3×3 formation battles with three difficulty levels.</li>
+      <li>Story Tree: a map of the decisions you have made.</li>
+      <li>A region map that changes with each chapter, with notes on the modern-day Chinese names of cities.</li>
+      <li>Character cards and collections that open as you read.</li>
+      <li>Character ages shown per scene, only for characters who appear.</li>
+      <li>Achievements and a story score.</li>
+      <li>Pure Reading mode, with no interactive elements.</li>
+      <li>Rewritten in a casual style (narrator, teasers, dialogue); not copied from any source.</li>
+    </ul>
+
+    <p><a href="digitink.html">Read the Digitink Privacy Policy</a></p>
+  </div>
+
+  <footer>© 2026 WIAWIN · www.wiawin.my.id<br>All rights reserved.</footer>
 </main>
-<script>
-(function () {
-  var root = document.documentElement;
-  function valid(l) { return l === "en" || l === "id"; }
-  function setLang(l, save) {
-    root.lang = l;
-    document.querySelectorAll(".lang button").forEach(function (b) {
-      b.setAttribute("aria-pressed", b.getAttribute("data-set") === l ? "true" : "false");
-    });
-    document.querySelectorAll("a.plink").forEach(function (a) { a.href = "mindmemory.html#" + l; });
-    if (save) { try { localStorage.setItem("lang", l); } catch (e) {} }
-  }
-  var start = "en", h = location.hash.replace("#", "");
-  if (valid(h)) start = h;
-  else { try { var s = localStorage.getItem("lang"); if (valid(s)) start = s; } catch (e) {} }
-  setLang(start, false);
-  document.querySelectorAll(".lang button").forEach(function (b) {
-    b.addEventListener("click", function () { setLang(b.getAttribute("data-set"), true); });
-  });
-})();
-</script>
 </body>
 </html>

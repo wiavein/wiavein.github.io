@@ -5,8 +5,8 @@
      crossorigin="anonymous"></script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>WIAWIN – Creating Opportunities, Connecting Business</title>
-<meta name="description" content="WIAWIN – Creating Opportunities, Connecting Business. Android app developer. Mind Memory app and privacy policy.">
+<title>WIAWIN – Learning &amp; Productivity Apps</title>
+<meta name="description" content="WIAWIN – Learning &amp; Productivity Apps. Android app developer. Mind Memory and Digitink apps and their privacy policies.">
 <link rel="icon" type="image/webp" href="logo.webp">
 <style>
   /* Latar sama dengan latar logo (#F6EDD6) */
@@ -14,12 +14,13 @@
   * { box-sizing: border-box; }
   body { margin:0; background:var(--bg); color:var(--text); font-family:"Segoe UI",system-ui,-apple-system,Roboto,"Helvetica Neue",Arial,sans-serif; line-height:1.7; }
   main { max-width:42rem; margin:0 auto; padding:1rem 1.25rem 4rem; }
-  .topbar { display:flex; justify-content:space-between; align-items:center; gap:1rem; }
-  .logo { display:block; width:72px; height:72px; object-fit:contain; }
+  .topbar { display:flex; justify-content:flex-start; align-items:center; gap:1rem; }
+  .logo { display:block; width:72px; height:72px; object-fit:contain; flex:none; }
   a:focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
-  header { padding:1.5rem 0 .5rem; }
-  h1 { font-size:2.4rem; letter-spacing:.06em; margin:0 0 .2rem; color:var(--gold); line-height:1.2; }
-  .motto { color:var(--muted); font-size:1.1rem; font-style:italic; margin:0; }
+  header { padding:.5rem 0; }
+  /* Biru tua (navy) untuk nama perusahaan */
+  h1 { font-size:2.4rem; letter-spacing:.06em; margin:0; color:#14213d; line-height:1.15; }
+  .motto { color:var(--muted); font-size:1.05rem; margin:0; line-height:1.4; }
   h2 { font-size:1.2rem; margin:2.2rem 0 .6rem; color:var(--accent); }
   p { max-width:65ch; margin:.4rem 0; }
   a { color:var(--accent); }
@@ -38,16 +39,15 @@
 </head>
 <body>
 <main>
-  <div class="topbar">
+  <header class="topbar">
     <img class="logo" src="logo.webp" alt="WIAWIN logo" width="72" height="72">
-  </div>
-
-  <header>
-    <h1>WIAWIN</h1>
-    <p class="motto">Creating Opportunities, Connecting Business</p>
+    <div>
+      <h1>WIAWIN</h1>
+      <p class="motto">Learning &amp; Productivity Apps</p>
+    </div>
   </header>
 
-  <h2>Application</h2>
+  <h2>Applications</h2>
   <div class="app">
     <div class="app-head">
       <img src="logomm.webp" alt="Mind Memory app logo" width="56" height="56">
@@ -106,7 +106,7 @@
       <li>Listen to the story (TTS): the voice matches the chapter's language, and pages turn automatically.</li>
       <li>Bookmarks, notes, and reading history.</li>
     </ul>
-    <h4>Interactive (Sam Kok - Romance of the Three Kingdoms)</h4>
+    <h4>Interactive (Sam Kok – Romance of the Three Kingdoms)</h4>
     <ul>
       <li>Story choices affect Loyalty, Reputation, and Strategy.</li>
       <li>3×3 formation battles with three difficulty levels.</li>

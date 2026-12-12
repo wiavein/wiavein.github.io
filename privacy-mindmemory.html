@@ -27,6 +27,8 @@
   a:focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
   h1 { line-height:1.25; }
   h2 { font-size:1.2rem; margin:2.2rem 0 .6rem; color:var(--accent); }
+  /* Tautan ke bagian (#ads) tidak tertutup bilah WIAWIN */
+  h2 { scroll-margin-top:5rem; }
   p, li { max-width:65ch; }
   .meta { display:flex; align-items:center; gap:.8rem; color:var(--muted); margin:0 0 1.5rem; }
   /* Logo Mind Memory, sama dengan di aplikasi: persegi, dipotong dari tengah */
@@ -66,11 +68,11 @@
   <h1>Privacy Policy</h1>
   <div class="meta">
     <img src="logomm.webp" alt="Mind Memory app logo" width="56" height="56">
-    <p style="margin:0">App: <strong>Mind Memory</strong> · Developer: <strong>WIAWIN</strong><br>Last updated: <strong>17 November 2026</strong></p>
+    <p style="margin:0">App: <strong>Mind Memory</strong> · Developer: <strong>WIAWIN</strong><br>Last updated: <strong>12 December 2026</strong></p>
   </div>
 
   <div class="summary">
-    <p><strong>In short:</strong> the notes and attachments you create stay only on your device. We have no server for user data, and we do not collect, transmit, or sell your data.</p>
+    <p><strong>In short:</strong> the notes and attachments you create stay only on your device. We have no server for user data and never see your notes. The App requires an internet connection and shows ads from Google AdMob, which may collect certain device data as described in <a href="#ads">section 4</a>.</p>
   </div>
 
   <h2>1. Data Stored on Your Device</h2>
@@ -81,7 +83,7 @@
       <li>Attachments you add: photos, videos, voice recordings, and handwritten drawings (Pictograph);</li>
       <li>Settings: language, reminder schedule, and guide preferences.</li>
     </ul>
-    <p>We do not receive or access this data. The App has no account or login, and we do not collect names, emails, phone numbers, location, or contacts.</p>
+    <p>We do not receive or access this data. The App has no account or login, and we do not collect your name, email, phone number, contacts, or notes. Our advertising partner, Google AdMob, collects limited device data as described in <a href="#ads">section 4</a>.</p>
   </div>
 
   <h2>2. Permissions</h2>
@@ -92,15 +94,28 @@
         <tr><td>Microphone</td><td>Record voice as an attachment. Active only while you press the record button.</td></tr>
         <tr><td>Notifications</td><td>Show the review and writing reminders you set.</td></tr>
         <tr><td>Run at device startup</td><td>Reschedule your reminders after the device restarts.</td></tr>
+        <tr><td>Internet</td><td>Show ads and check for app updates through Google Play.</td></tr>
+        <tr><td>Advertising ID</td><td>Used by Google AdMob to show and measure ads and to prevent fraud.</td></tr>
       </tbody>
     </table>
   </div>
   <p>Photos and videos are chosen with Android's built-in file picker, so the App only reads the files you select. You can turn permissions off any time in <em>Android Settings → Apps → Mind Memory → Permissions</em>.</p>
 
-  <h2>3. Sharing Started by You</h2>
+  <h2 id="ads">3. Advertising (Google AdMob)</h2>
+  <p>The App shows ads provided by Google AdMob (Google LLC). To show and measure ads, AdMob may collect and process:</p>
+  <ul>
+    <li>your device's advertising ID and other device identifiers;</li>
+    <li>your IP address and approximate location (country/city) derived from it;</li>
+    <li>device information such as model, operating system version, and language;</li>
+    <li>interactions with ads (impressions and clicks).</li>
+  </ul>
+  <p>This data is sent directly to Google, not to us, and is governed by the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a> and <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">How Google uses information from sites or apps that use its services</a>. In some regions, such as the European Economic Area and the UK, the App asks for your consent before ads are personalized; you can change this choice any time in the App's <em>Settings → Ad privacy</em>.</p>
+  <p>Your notes, materials, and attachments are never sent to AdMob or any other party.</p>
+
+  <h2>4. Sharing Started by You</h2>
   <p>The <strong>Share</strong> button lets you choose which text and attachments to send, and through which app (for example WhatsApp), using Android's share menu. The transfer is done by the app you choose and follows that app's privacy policy. We receive no copy.</p>
 
-  <h2>4. Security and Deletion</h2>
+  <h2>5. Security and Deletion</h2>
   <div>
     <p>Your data is kept in the App's private storage, which other apps cannot access without special privileges. Security also depends on your device, so we recommend using a screen lock.</p>
     <ul>
@@ -108,15 +123,16 @@
       <li>Or clear everything via <em>Android Settings → Apps → Mind Memory → Storage → Clear data</em>, or by uninstalling the App.</li>
     </ul>
     <p>Because your notes exist only on your device, we cannot recover deleted data. Back up important data yourself.</p>
+    <p>You can reset or delete your advertising ID any time in <em>Android Settings → Google → Ads</em> (menu names may differ by phone brand). Data collected by Google AdMob is handled by Google under its privacy policy.</p>
   </div>
 
-  <h2>5. Children</h2>
-  <p>The App is not directed to children under 13, and we do not knowingly collect personal information from them.</p>
+  <h2>6. Children</h2>
+  <p>The App is intended for a general audience and is not directed to children under 13. Ads in the App are not configured for children, and we do not knowingly collect personal information from children.</p>
 
-  <h2>6. Changes to This Policy</h2>
+  <h2>7. Changes to This Policy</h2>
   <p>If we change how the App handles data, this page will be updated with a new date before the change is released.</p>
 
-  <h2>7. Contact</h2>
+  <h2>8. Contact</h2>
   <p>Questions about this policy:</p>
   <div class="contact">
     <a href="mailto:herryx@gmail.com" aria-label="Email us" title="Email us">

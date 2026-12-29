@@ -28,6 +28,8 @@
   a { color:var(--accent); }
   .app { background:var(--surface); border:1px solid var(--line); border-radius:8px; padding:1rem 1.1rem; }
   .app-head { display:flex; align-items:center; gap:.8rem; margin-bottom:.4rem; }
+  .app-link { display:flex; align-items:center; gap:.8rem; color:inherit; text-decoration:none; }
+  .app-link:hover h3 { text-decoration:underline; }
   /* Sama dengan tampilan logo di aplikasi: persegi, dipotong dari tengah */
   .app-head img { width:56px; height:56px; object-fit:cover; border-radius:14px; flex:none; }
   .app h3 { margin:0; font-size:1.25rem; }
@@ -52,7 +54,7 @@
 <body>
 <main>
   <header class="topbar">
-    <a class="home" href="index.html" aria-label="WIAWIN home">
+    <a class="home" href="https://play.google.com/store/apps/developer?id=wiawin" target="_blank" rel="noopener noreferrer" aria-label="WIAWIN on Google Play">
       <img class="logo" src="logo.webp" alt="WIAWIN logo" width="72" height="72">
       <div>
         <h1>WIAWIN</h1>
@@ -64,8 +66,10 @@
   <h2>Applications</h2>
   <div class="app">
     <div class="app-head">
-      <img src="logomm.webp" alt="Mind Memory app logo" width="56" height="56">
-      <h3>Mind Memory</h3>
+      <a class="app-link" href="https://play.google.com/store/apps/details?id=id.my.wiawin.mindmemory" target="_blank" rel="noopener noreferrer" aria-label="Mind Memory on Google Play">
+        <img src="logomm.webp" alt="Mind Memory app logo" width="56" height="56">
+        <h3>Mind Memory</h3>
+      </a>
     </div>
 
     <h4>What is Mind Memory?</h4>
@@ -99,8 +103,10 @@
 
   <div class="app" id="digit-ink">
     <div class="app-head">
-      <img src="digitink.jpeg" alt="Digit Ink app logo" width="56" height="56">
-      <h3>Digit Ink</h3>
+      <a class="app-link" href="https://play.google.com/store/apps/details?id=id.my.wiawin.digitink" target="_blank" rel="noopener noreferrer" aria-label="Digit Ink on Google Play">
+        <img src="digitink.jpeg" alt="Digit Ink app logo" width="56" height="56">
+        <h3>Digit Ink</h3>
+      </a>
     </div>
 
     <h4>App (Bookshelf)</h4>
